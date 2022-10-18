@@ -16,6 +16,24 @@ for i = [0,..., n):
             indexOfSmallest = j
     swap(a, i, indexOfSmallest)
 
+## sort 2
+```
+border = 1
+while border < len(arr):
+    insert(arr, border)
+    border += 1
+
+def insert(arr, index):
+    i = index - 1
+    newThing = arr[index]
+    while arr[i] > newThing:
+        arr[i+1] = arr[i]
+        i -= 1
+    arr[i+1] = newThing
+
+```
+
+
 
 ## sort3
 TBD
