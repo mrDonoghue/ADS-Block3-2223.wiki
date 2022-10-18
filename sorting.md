@@ -18,6 +18,7 @@ for i = [0,..., n):
         if a[j] < a[indexOfSmallest]:
             indexOfSmallest = j
     swap(a, i, indexOfSmallest)
+```
 
 ## sort 2
 ```
@@ -36,8 +37,6 @@ def insert(arr, index):
 
 ```
 
-
-```
 
 ## sort3
 TBD
